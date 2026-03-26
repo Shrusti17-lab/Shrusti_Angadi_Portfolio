@@ -1,0 +1,6 @@
+{
+    "name": "portfolio-hub-wrapper",
+    "scripts": {
+        "dev": "cd Portfolio-Hub && pnpm run dev"
+    }
+}
